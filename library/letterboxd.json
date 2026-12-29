@@ -1,5 +1,31 @@
 [
   {
+    "title": "Spider-Man: Brand New Day",
+    "year": 2026,
+    "director": null,
+    "genres": [],
+    "rating": 3,
+    "last_watched": "2026-12-27",
+    "takeaway": null,
+    "link": "https://letterboxd.com/film/spider-man-brand-new-day/",
+    "poster": "posters/spider-man-brand-new-day.jpg",
+    "liked": false,
+    "rewatch": false
+  },
+  {
+    "title": "Toy Story 5",
+    "year": 2026,
+    "director": null,
+    "genres": [],
+    "rating": 2,
+    "last_watched": "2026-12-27",
+    "takeaway": null,
+    "link": "https://letterboxd.com/film/toy-story-5/",
+    "poster": "posters/toy-story-5.jpg",
+    "liked": false,
+    "rewatch": false
+  },
+  {
     "title": "Wildwood",
     "year": 2026,
     "director": null,
