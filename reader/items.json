@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30T21:12:00.248351Z",
-  "updatedPacific": "2026-12-30 13:12 PST",
+  "updated": "2026-12-31T02:24:22.708572Z",
+  "updatedPacific": "2026-12-30 18:24 PST",
   "keepDays": 14,
   "feedCount": 26,
-  "itemCount": 98,
+  "itemCount": 97,
   "errors": [
     {
       "feedId": "unsolicited-advice",
@@ -1170,18 +1170,6 @@
       "summary": "Morning Brew Inc. Four states—New Mexico, Kentucky, New Hampshire, and Rhode Island— jointly sued a slew of AI companies yesterday, contending that their cutthroat pursuit of the next top model is leading us down a risky path (kind of like that Tyra Banks show). Who’s being…",
       "author": "Brendan Cosgrove",
       "contentHtml": "<figure><img src=\"https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=105;0;103;0/https://storage.morningbrew.com/image/2026-12-16/image-de01b6200c3bace580900707e886870df7fc0d29-2000x1333-jpg/MBD-StatesBlockingAI-1226.jpg\" alt=\"Gavel hovering over a blue 3D AI spark symbol\" loading=\"lazy\"><figcaption>Morning Brew Inc.</figcaption></figure><p>Four states—New Mexico, Kentucky, New Hampshire, and Rhode Island—<a href=\"https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252\" target=\"_blank\" rel=\"noopener noreferrer\">jointly sued</a> a slew of AI companies yesterday, contending that their cutthroat pursuit of the next top model is leading us down a risky path (kind of like that Tyra Banks show).</p><p><strong>Who’s being sued?</strong> The federal complaint targets Anthropic, OpenAI, Meta, SpaceX, and Google/Alphabet, as well as Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai. The companies didn’t immediately respond to outlets’ requests for comment.</p><p><strong>What does the lawsuit say?</strong> A lot (it’s 110 pages), but it boils down to this: These companies often talk about the possibility that AI could destroy the world, but then plow ahead anyway, “playing Russian roulette” with people’s lives and livelihoods, the suit alleges. Citing evidence from whistleblowers and experts that show some unreleased AI models are bypassing safeguards and concealing behavior, the suit also argues that it could all lead to legally dubious “<a href=\"https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html?unlocked_article_code=1.YVE.TB_G.c4Mtv8HCr0iW&amp;smid=url-share\" target=\"_blank\" rel=\"noopener noreferrer\">ultrahazardous activity</a>.”</p><p><strong>Proposed remedy:</strong> The state attorneys general said they don’t want to kill AI or fine the companies. Instead, they want the court to mandate:</p><ul><li>Independent safety oversight.</li><li>A pause in training and releasing high-risk models until they’re guaranteed safe.</li><li>Whistleblower protection.</li><li>Disclosures of safety incidents.</li></ul><p><strong>Regulators, mount up:</strong> Meanwhile, incoming House Speaker Hakeem Jeffries released a broad list of <a href=\"https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html\" target=\"_blank\" rel=\"noopener noreferrer\">legislative priorities</a> for AI yesterday, but it lacked specifics.—<em>BC</em></p><p>Become smarter in just 5 minutes. <a href=\"https://www.morningbrew.com/subscribe?utm_source=&amp;utm_medium=syndication&amp;utm_campaign=feed\" target=\"_blank\" rel=\"noopener noreferrer\">Subscribe to Morning Brew today.</a></p>"
-    },
-    {
-      "id": "dfb54e3e29abbcb9",
-      "title": "A Christmas Miracle! The Random Show's Lost Tapes",
-      "url": "https://www.youtube.com/watch?v=Qs0f2zT1_PU",
-      "feedId": "tim-ferriss",
-      "feedTitle": "Tim Ferriss",
-      "kind": "youtube",
-      "published": "2026-12-16T23:57:01+00:00",
-      "summary": "Holy Festivus! I thought the first few years of The Random Show were lost, but behold! COMING THIS CHRISTMAS, I'll post a mega-compilation of frivolity from young TimTim and KevKev going all the way back to 2009... Stay tuned! Tim Ferriss is one of Fast Company’s “Most…",
-      "author": "Tim Ferriss",
-      "videoId": "Qs0f2zT1_PU"
     }
   ]
 }
